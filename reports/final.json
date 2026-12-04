@@ -1,0 +1,66 @@
+{
+  "chosen": "logreg C=1.0",
+  "chosen_settings": {
+    "seed": 7,
+    "model": "logreg",
+    "C": 1.0,
+    "n_estimators": 100,
+    "max_iter": 2000,
+    "threshold": 0.5,
+    "min_precision": 0.5,
+    "registry_dir": "registry",
+    "tracking_dir": "runs"
+  },
+  "rule": "keep runs with val_precision >= 0.5, then highest val_recall; an exact tie goes to the first in the grid",
+  "data_id": "17f3e48011794645",
+  "baseline_validation": {
+    "val_recall": 0.0,
+    "val_precision": 0.0,
+    "val_f1": 0.0,
+    "val_accuracy": 0.7483333333333333,
+    "val_missed": 302,
+    "val_false_alarms": 0,
+    "val_empty_stations": 302
+  },
+  "chosen_validation": {
+    "val_recall": 0.6291390728476821,
+    "val_precision": 0.7335907335907336,
+    "val_f1": 0.6773618538324421,
+    "val_accuracy": 0.8491666666666666,
+    "val_missed": 112,
+    "val_false_alarms": 69,
+    "val_empty_stations": 302
+  },
+  "seed_check": {
+    "seeds": [
+      7,
+      8,
+      9
+    ],
+    "val_recall": [
+      0.6291,
+      0.6589,
+      0.6391
+    ],
+    "mean": 0.6424,
+    "min": 0.6291,
+    "max": 0.6589
+  },
+  "effectively_tied": [
+    "logreg C=0.1",
+    "logreg C=1.0",
+    "logreg C=10.0",
+    "forest n_estimators=50",
+    "forest n_estimators=100",
+    "forest n_estimators=300"
+  ],
+  "test_scored_once": {
+    "test_recall": 0.6688741721854304,
+    "test_precision": 0.7565543071161048,
+    "test_f1": 0.7100175746924429,
+    "test_accuracy": 0.8625,
+    "test_missed": 100,
+    "test_false_alarms": 65,
+    "test_empty_stations": 302
+  }
+}
