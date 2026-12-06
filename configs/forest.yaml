@@ -1,0 +1,8 @@
+# The same settings, but a random forest.
+seed: 7
+model: forest
+n_estimators: 300
+threshold: 0.5
+min_precision: 0.5
+registry_dir: registry
+tracking_dir: runs
